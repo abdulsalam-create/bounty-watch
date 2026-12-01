@@ -2490,15 +2490,15 @@
    "https://corporate.wolt.com": {
     "eps": [],
     "gen": "",
-    "hash": "face6fcdfd23",
+    "hash": "88ec61dfd7e3",
     "js": [
      "js",
-     "main.a41dff70eb597896b7ce.js",
+     "main.cbd737bc59edcd6369bc.js",
      "mapbox-gl.js"
     ],
     "jsurls": [
      "https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.js",
-     "https://corporate.wolt.com/main.a41dff70eb597896b7ce.js",
+     "https://corporate.wolt.com/main.cbd737bc59edcd6369bc.js",
      "https://maps.googleapis.com/maps/api/js"
     ],
     "powered": "Express",
@@ -2679,8 +2679,8 @@
      "runtime.js"
     ],
     "jsurls": [
-     "https://ops.wolt.com/static/apps/shell/releases/e50ecca1267dafb0957825d6a372e8426b5d2de7/main.js",
-     "https://ops.wolt.com/static/apps/shell/releases/e50ecca1267dafb0957825d6a372e8426b5d2de7/runtime.js"
+     "https://ops.wolt.com/static/apps/shell/releases/7ce91f8fad146e409a5492c8ad6a8afc41e3305c/main.js",
+     "https://ops.wolt.com/static/apps/shell/releases/7ce91f8fad146e409a5492c8ad6a8afc41e3305c/runtime.js"
     ],
     "powered": "",
     "server": "",
