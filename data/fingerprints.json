@@ -386,19 +386,17 @@
    "https://arsentomsky.indrive.com": {
     "eps": [],
     "gen": "",
-    "hash": "7e39ee5dd609",
+    "hash": "d727c93d6590",
     "js": [
-     "arsens-page.3cc512ae.46bcfc53d5f8334e.js",
-     "arsens-page.schunk.7321a5097fb66f41.js",
-     "jquery-3.5.1.min.dc5e7f18c8.js"
+     "arsens-page.js",
+     "jquery-3.5.1.min.js"
     ],
     "jsurls": [
-     "https://cdn.prod.website-files.com/69d66e4cecda7c1f49c09f18/js/arsens-page.3cc512ae.46bcfc53d5f8334e.js",
-     "https://cdn.prod.website-files.com/69d66e4cecda7c1f49c09f18/js/arsens-page.schunk.7321a5097fb66f41.js",
-     "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js"
+     "https://arsentomsky.indrive.com/js/arsens-page.js",
+     "https://arsentomsky.indrive.com/js/jquery-3.5.1.min.js"
     ],
     "powered": "",
-    "server": "cloudflare",
+    "server": "AmazonS3",
     "title": "Arsen Tomsky | CEO &amp; Founder of inDrive"
    },
    "https://ath-cf.euce1.indriverapp.com": {
@@ -2490,15 +2488,15 @@
    "https://corporate.wolt.com": {
     "eps": [],
     "gen": "",
-    "hash": "84d98f16c0cb",
+    "hash": "777765f96c2b",
     "js": [
      "js",
-     "main.e30a694c28527ab47d46.js",
+     "main.e338af683d625036b820.js",
      "mapbox-gl.js"
     ],
     "jsurls": [
      "https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.js",
-     "https://corporate.wolt.com/main.e30a694c28527ab47d46.js",
+     "https://corporate.wolt.com/main.e338af683d625036b820.js",
      "https://maps.googleapis.com/maps/api/js"
     ],
     "powered": "Express",
@@ -2595,12 +2593,13 @@
      "flag:flag.xk"
     ],
     "gen": "",
-    "hash": "9a719a1ede1a",
+    "hash": "21617328fe9e",
     "js": [
      "05ymr5h4lsne4.js",
      "09hgwx2l5ti1g.js",
      "09kl9xd9u3mea.js",
      "0ag0dz65x3yko.js",
+     "0cdqbitn63bdc.js",
      "0e519ntu36sly.js",
      "0r6i31_hysd-4.js",
      "10t8666i7yasp.js",
@@ -2612,13 +2611,12 @@
      "25sqjzf_75nzd.js",
      "28ehf083sglf2.js",
      "2c6ceplm7zxjm.js",
-     "2cyr805uz6ede.js",
      "2e_-i14kf77kx.js",
-     "2etbn80nqoueg.js",
      "2rpyij5477uvr.js",
      "33niumjmeem98.js",
      "367e4ni0zsibn.js",
      "38v2vkemv5b7i.js",
+     "38w6vtj0t3vll.js",
      "3_qyki4ulru9s.js",
      "3a2ybsvls004c.js",
      "3bp999hqvh-n6.js",
@@ -2626,14 +2624,18 @@
      "_buildManifest.js",
      "_clientMiddlewareManifest.js",
      "_ssgManifest.js",
-     "turbopack-01qesfzsolsl4.js",
-     "turbopack-2-9mx_zzpqmgb.js"
+     "turbopack-2-9mx_zzpqmgb.js",
+     "turbopack-43q45u_k5x2bl.js"
     ],
     "jsurls": [
+     "https://merchant.wolt.com/_next/static/VOehQspPHlbi4HoM-cUND/_buildManifest.js",
+     "https://merchant.wolt.com/_next/static/VOehQspPHlbi4HoM-cUND/_clientMiddlewareManifest.js",
+     "https://merchant.wolt.com/_next/static/VOehQspPHlbi4HoM-cUND/_ssgManifest.js",
      "https://merchant.wolt.com/_next/static/chunks/05ymr5h4lsne4.js",
      "https://merchant.wolt.com/_next/static/chunks/09hgwx2l5ti1g.js",
      "https://merchant.wolt.com/_next/static/chunks/09kl9xd9u3mea.js",
      "https://merchant.wolt.com/_next/static/chunks/0ag0dz65x3yko.js",
+     "https://merchant.wolt.com/_next/static/chunks/0cdqbitn63bdc.js",
      "https://merchant.wolt.com/_next/static/chunks/0e519ntu36sly.js",
      "https://merchant.wolt.com/_next/static/chunks/0r6i31_hysd-4.js",
      "https://merchant.wolt.com/_next/static/chunks/10t8666i7yasp.js",
@@ -2645,22 +2647,18 @@
      "https://merchant.wolt.com/_next/static/chunks/25sqjzf_75nzd.js",
      "https://merchant.wolt.com/_next/static/chunks/28ehf083sglf2.js",
      "https://merchant.wolt.com/_next/static/chunks/2c6ceplm7zxjm.js",
-     "https://merchant.wolt.com/_next/static/chunks/2cyr805uz6ede.js",
      "https://merchant.wolt.com/_next/static/chunks/2e_-i14kf77kx.js",
-     "https://merchant.wolt.com/_next/static/chunks/2etbn80nqoueg.js",
      "https://merchant.wolt.com/_next/static/chunks/2rpyij5477uvr.js",
      "https://merchant.wolt.com/_next/static/chunks/33niumjmeem98.js",
      "https://merchant.wolt.com/_next/static/chunks/367e4ni0zsibn.js",
      "https://merchant.wolt.com/_next/static/chunks/38v2vkemv5b7i.js",
+     "https://merchant.wolt.com/_next/static/chunks/38w6vtj0t3vll.js",
      "https://merchant.wolt.com/_next/static/chunks/3_qyki4ulru9s.js",
      "https://merchant.wolt.com/_next/static/chunks/3a2ybsvls004c.js",
      "https://merchant.wolt.com/_next/static/chunks/3bp999hqvh-n6.js",
      "https://merchant.wolt.com/_next/static/chunks/44z471dn0glnl.js",
-     "https://merchant.wolt.com/_next/static/chunks/turbopack-01qesfzsolsl4.js",
      "https://merchant.wolt.com/_next/static/chunks/turbopack-2-9mx_zzpqmgb.js",
-     "https://merchant.wolt.com/_next/static/hwwzDqHLqGds1nhfkgfrU/_buildManifest.js",
-     "https://merchant.wolt.com/_next/static/hwwzDqHLqGds1nhfkgfrU/_clientMiddlewareManifest.js",
-     "https://merchant.wolt.com/_next/static/hwwzDqHLqGds1nhfkgfrU/_ssgManifest.js"
+     "https://merchant.wolt.com/_next/static/chunks/turbopack-43q45u_k5x2bl.js"
     ],
     "powered": "",
     "server": "",
@@ -2675,8 +2673,8 @@
      "runtime.js"
     ],
     "jsurls": [
-     "https://ops.wolt.com/static/apps/shell/releases/6b741bb57479b9f9497f5edc6346a0ff479f108a/main.js",
-     "https://ops.wolt.com/static/apps/shell/releases/6b741bb57479b9f9497f5edc6346a0ff479f108a/runtime.js"
+     "https://ops.wolt.com/static/apps/shell/releases/166fee8647d99d411a0626e5c4fe583eadff0dc4/main.js",
+     "https://ops.wolt.com/static/apps/shell/releases/166fee8647d99d411a0626e5c4fe583eadff0dc4/runtime.js"
     ],
     "powered": "",
     "server": "",
