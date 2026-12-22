@@ -386,13 +386,15 @@
    "https://arsentomsky.indrive.com": {
     "eps": [],
     "gen": "",
-    "hash": "d727c93d6590",
+    "hash": "737ea754c0d3",
     "js": [
      "arsens-page.js",
+     "index.js",
      "jquery-3.5.1.min.js"
     ],
     "jsurls": [
      "https://arsentomsky.indrive.com/js/arsens-page.js",
+     "https://arsentomsky.indrive.com/js/db/index.js",
      "https://arsentomsky.indrive.com/js/jquery-3.5.1.min.js"
     ],
     "powered": "",
@@ -2591,19 +2593,20 @@
      "flag:flag.xk"
     ],
     "gen": "",
-    "hash": "677614de13ae",
+    "hash": "0d55ddf3246e",
     "js": [
      "0blq7nhrkx4cw.js",
+     "0evh60lpgajqi.js",
      "0hms-1g1ic2ow.js",
      "0i-8u8u7g1ly_.js",
      "0lvzlrez8e2bi.js",
+     "0yxkujh-3m-x2.js",
      "1_tkzew6e6z54.js",
      "1c851pd0gpost.js",
      "1fkjdn6_h38lh.js",
      "1fwznq-998it3.js",
      "1g41-_ez194us.js",
      "1mi8037-a6uiq.js",
-     "1nt46amv-18ma.js",
      "1tpd1iggb1z20.js",
      "28-eonjidrhxq.js",
      "2arvjwy7hwjgh.js",
@@ -2611,7 +2614,6 @@
      "2ecj5zkhob9cc.js",
      "2gsfiqf2i0_rw.js",
      "2v0dnwv22f6tf.js",
-     "30jgdwxr36veo.js",
      "38v_05k_pqhia.js",
      "3f5o69pus79m8.js",
      "3smanntic38en.js",
@@ -2621,23 +2623,24 @@
      "_clientMiddlewareManifest.js",
      "_ssgManifest.js",
      "turbopack-19deqh3e7g91k.js",
-     "turbopack-27j6q__drmsh-.js"
+     "turbopack-413knag3fh9mb.js"
     ],
     "jsurls": [
-     "https://merchant.wolt.com/_next/static/F_Dmeyrit31O1xx0qL7HV/_buildManifest.js",
-     "https://merchant.wolt.com/_next/static/F_Dmeyrit31O1xx0qL7HV/_clientMiddlewareManifest.js",
-     "https://merchant.wolt.com/_next/static/F_Dmeyrit31O1xx0qL7HV/_ssgManifest.js",
+     "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_buildManifest.js",
+     "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_clientMiddlewareManifest.js",
+     "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_ssgManifest.js",
      "https://merchant.wolt.com/_next/static/chunks/0blq7nhrkx4cw.js",
+     "https://merchant.wolt.com/_next/static/chunks/0evh60lpgajqi.js",
      "https://merchant.wolt.com/_next/static/chunks/0hms-1g1ic2ow.js",
      "https://merchant.wolt.com/_next/static/chunks/0i-8u8u7g1ly_.js",
      "https://merchant.wolt.com/_next/static/chunks/0lvzlrez8e2bi.js",
+     "https://merchant.wolt.com/_next/static/chunks/0yxkujh-3m-x2.js",
      "https://merchant.wolt.com/_next/static/chunks/1_tkzew6e6z54.js",
      "https://merchant.wolt.com/_next/static/chunks/1c851pd0gpost.js",
      "https://merchant.wolt.com/_next/static/chunks/1fkjdn6_h38lh.js",
      "https://merchant.wolt.com/_next/static/chunks/1fwznq-998it3.js",
      "https://merchant.wolt.com/_next/static/chunks/1g41-_ez194us.js",
      "https://merchant.wolt.com/_next/static/chunks/1mi8037-a6uiq.js",
-     "https://merchant.wolt.com/_next/static/chunks/1nt46amv-18ma.js",
      "https://merchant.wolt.com/_next/static/chunks/1tpd1iggb1z20.js",
      "https://merchant.wolt.com/_next/static/chunks/28-eonjidrhxq.js",
      "https://merchant.wolt.com/_next/static/chunks/2arvjwy7hwjgh.js",
@@ -2645,14 +2648,13 @@
      "https://merchant.wolt.com/_next/static/chunks/2ecj5zkhob9cc.js",
      "https://merchant.wolt.com/_next/static/chunks/2gsfiqf2i0_rw.js",
      "https://merchant.wolt.com/_next/static/chunks/2v0dnwv22f6tf.js",
-     "https://merchant.wolt.com/_next/static/chunks/30jgdwxr36veo.js",
      "https://merchant.wolt.com/_next/static/chunks/38v_05k_pqhia.js",
      "https://merchant.wolt.com/_next/static/chunks/3f5o69pus79m8.js",
      "https://merchant.wolt.com/_next/static/chunks/3smanntic38en.js",
      "https://merchant.wolt.com/_next/static/chunks/3xheqecmpc9n0.js",
      "https://merchant.wolt.com/_next/static/chunks/3xhwkivg5c3gr.js",
      "https://merchant.wolt.com/_next/static/chunks/turbopack-19deqh3e7g91k.js",
-     "https://merchant.wolt.com/_next/static/chunks/turbopack-27j6q__drmsh-.js"
+     "https://merchant.wolt.com/_next/static/chunks/turbopack-413knag3fh9mb.js"
     ],
     "powered": "",
     "server": "",
@@ -2667,8 +2669,8 @@
      "runtime.js"
     ],
     "jsurls": [
-     "https://ops.wolt.com/static/apps/shell/releases/55d241a18111914076e564a7a7d64e646e64a899/main.js",
-     "https://ops.wolt.com/static/apps/shell/releases/55d241a18111914076e564a7a7d64e646e64a899/runtime.js"
+     "https://ops.wolt.com/static/apps/shell/releases/ab9e2c76b005da183631d67c3c0e566956bce1f3/main.js",
+     "https://ops.wolt.com/static/apps/shell/releases/ab9e2c76b005da183631d67c3c0e566956bce1f3/runtime.js"
     ],
     "powered": "",
     "server": "",
