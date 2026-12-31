@@ -2490,15 +2490,15 @@
    "https://corporate.wolt.com": {
     "eps": [],
     "gen": "",
-    "hash": "2f0853289856",
+    "hash": "3c1c3ed3978d",
     "js": [
      "js",
-     "main.55e9ff35319cfb3b0f5b.js",
+     "main.626ff7715508ac28e7e0.js",
      "mapbox-gl.js"
     ],
     "jsurls": [
      "https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.js",
-     "https://corporate.wolt.com/main.55e9ff35319cfb3b0f5b.js",
+     "https://corporate.wolt.com/main.626ff7715508ac28e7e0.js",
      "https://maps.googleapis.com/maps/api/js"
     ],
     "powered": "Express",
